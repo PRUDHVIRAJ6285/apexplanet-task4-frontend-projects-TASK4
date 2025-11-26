@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Raj | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="brand">MINI DEMO PORTFOLIO || Prudhvi Raj</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="about" class="container section">
+      <h2>About Me</h2>
+      <p class="intro">
+        I'm a final-year B.Tech student specializing in Web Development and Software Engineering. I enjoy building responsive user interfaces, optimizing workflows, and mastering tools that bring ideas to life.
+      </p>
+
+      <div class="grid three about-cards">
+        <div class="card fancy">
+          <h3>Programming Languages</h3>
+          <ul>
+            <li>Java</li>
+            <li>Python</li>
+            <li>JavaScript</li>
+            <li>SQL</li>
+            <li>C</li>
+          </ul>
+        </div>
+        <div class="card fancy">
+          <h3>Web Technologies</h3>
+          <ul>
+            <li>HTML5 & CSS3</li>
+            <li>Bootstrap</li>
+            <li>React (Basics)</li>
+            <li>Node.js</li>
+            <li>Express.js</li>
+          </ul>
+        </div>
+        <div class="card fancy">
+          <h3>Tools & Skills</h3>
+          <ul>
+            <li>Git & GitHub</li>
+            <li>VS Code</li>
+            <li>MySQL</li>
+            <li>Responsive Design</li>
+            <li>Technical Documentation</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="projects" class="container section">
+      <h2>Projects</h2>
+      <div class="grid three cards">
+        <div class="card fancy">
+          <h3>Portfolio Website</h3>
+          <p>Multi-section responsive portfolio with About, Projects, and Contact sections.</p>
+        </div>
+        <div class="card fancy">
+          <h3>To-Do & Notes App</h3>
+          <p>LocalStorage-based app to manage tasks and notes with search and tagging.</p>
+        </div>
+        <div class="card fancy">
+          <h3>Product Listing Page</h3>
+          <p>Interactive product grid with filtering by category and sorting by price/rating.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="contact" class="container section">
+      <h2>Contact</h2>
+      <form class="contact-form" novalidate>
+        <div class="form-field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required />
+        </div>
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Say hello..." required></textarea>
+        </div>
+        <button type="submit" class="btn">Send</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>© <span id="year"></span> Raj. All rights reserved.</small>
+  </footer>
+</body>
+</html>

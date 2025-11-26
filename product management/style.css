@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0f1224;
+  color: #e7eaf6;
+}
+
+.container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+h1 {
+  text-align: center;
+  color: #6c8cff;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  justify-content: center;
+}
+
+select, input[type="range"] {
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: none;
+  background-color: #1c224a;
+  color: #e7eaf6;
+}
+
+label {
+  color: #b8bed4;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background-color: #1c224a;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.card h3 {
+  margin: 0 0 0.5rem;
+  color: #e7eaf6;
+}
+
+.card .category {
+  font-size: 0.9rem;
+  color: #b8bed4;
+}
+
+.card .price {
+  color: #ffcc70;
+  margin: 0.5rem 0;
+}
+
+.card .rating {
+  color: #6c8cff;
+  font-weight: bold;
+}
